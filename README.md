@@ -6,9 +6,9 @@ PhoneStream is a free Windows app for streaming mobile games and apps. Plug in y
 
 ## Download
 
-### [⬇ Download PhoneStream for Windows](https://github.com/Raees-12/PhoneStream-Download/releases/latest/download/PhoneStream-Setup.exe)
+### [⬇ Download PhoneStream for Windows](https://github.com/TheRaeesShaikh/PhoneStream-Download/releases/latest/download/PhoneStream-Setup.exe)
 
-Free · Windows 10 / 11 · about 10 MB · [All versions](https://github.com/Raees-12/PhoneStream-Download/releases)
+Free · Windows 10 / 11 · about 10 MB · [All versions](https://github.com/TheRaeesShaikh/PhoneStream-Download/releases)
 
 ## What it does
 
